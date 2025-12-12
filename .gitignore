@@ -1,0 +1,14 @@
+# Gradle build
+/build/
+/.gradle/
+
+# IntelliJ IDEA
+/.idea/
+/out/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local config (not for Git)
+src/main/resources/application.yml
